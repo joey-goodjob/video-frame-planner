@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "everygen-video-frame-planner"
+version = "0.1.0"
+description = "Calculate center crop and fit-inside rectangles for video reframing."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+
+[project.scripts]
+video-frame-planner = "video_frame_planner:main"
+
+[project.urls]
+Homepage = "https://everygen-ai.co/"
+Source = "https://github.com/joey-goodjob/video-frame-planner"
+
+[tool.setuptools]
+py-modules = ["video_frame_planner"]

@@ -10,11 +10,11 @@ def dimensions(source_width, source_height, target_width, target_height):
     source = Fraction(source_width, source_height)
     target = Fraction(target_width, target_height)
     if source > target:
-        crop_width = int(source_height * target)
+        crop_width = max(1, int(source_height * target))
         crop_height = source_height
     else:
         crop_width = source_width
-        crop_height = int(source_width / target)
+        crop_height = max(1, int(source_width / target))
     scale = min(Fraction(target_width, source_width), Fraction(target_height, source_height))
     fit_width = max(1, int(source_width * scale))
     fit_height = max(1, int(source_height * scale))
