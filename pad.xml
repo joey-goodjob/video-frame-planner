@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>XML metadata generator</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>EveryGen AI</Company_Name>
+    <Address_1 />
+    <Address_2 />
+    <City_Town />
+    <State_Province />
+    <Zip_Postal_Code />
+    <Country />
+    <Company_WebSite_URL>http://everygen-ai.co/</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Joey</Author_First_Name>
+      <Author_Last_Name />
+      <Author_Email>contact@everygen-ai.co</Author_Email>
+      <Contact_First_Name>Joey</Contact_First_Name>
+      <Contact_Last_Name />
+      <Contact_Email>contact@everygen-ai.co</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Sales_Email />
+      <Support_Email>contact@everygen-ai.co</Support_Email>
+      <General_Email>contact@everygen-ai.co</General_Email>
+      <Sales_Phone />
+      <Support_Phone />
+      <General_Phone />
+      <Fax_Phone />
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Video Frame Planner</Program_Name>
+    <Program_Version>0.1.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>22</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
+    <Program_Cost_Other_Code />
+    <Program_Cost_Other />
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_Install_Support>No Install Support</Program_Install_Support>
+    <Program_OS_Support>Mac OS X, Linux, Win10, Win11</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info>Initial public release with a command line interface for frame geometry.</Program_Change_Info>
+    <Program_Specific_Category>Audio &amp; Multimedia</Program_Specific_Category>
+    <Program_Category_Class>Audio &amp; Multimedia::Video Tools</Program_Category_Class>
+    <Program_System_Requirements>Python 3.9 or later; no extra dependencies.</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>3085</File_Size_Bytes>
+      <File_Size_K>3</File_Size_K>
+      <File_Size_MB>0.003</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+      <Expire_Count />
+      <Expire_Based_On />
+      <Expire_Other_Info />
+      <Expire_Month />
+      <Expire_Day />
+      <Expire_Year />
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>video, crop, aspect ratio, Python, planning</Keywords>
+      <Char_Desc_45>Calculate centered video crop positions</Char_Desc_45>
+      <Char_Desc_80>Calculate crop and fitted rectangles before changing video aspect ratio.</Char_Desc_80>
+      <Char_Desc_250>Video Frame Planner is an MIT-licensed Python command-line tool to calculate centered crops and fitted rectangles before changing the aspect ratio of video. Input source and target pixel dimensions to get crop coordinates and fit dimensions. No media upload or file modification is required.</Char_Desc_250>
+      <Char_Desc_450>Video Frame Planner is an MIT-licensed Python command-line tool to calculate centered crops and fitted rectangles before changing the aspect ratio of video. Input source and target pixel dimensions to get crop coordinates and fit dimensions. No media upload or file modification is required.</Char_Desc_450>
+      <Char_Desc_2000>Video Frame Planner is an MIT-licensed Python command-line tool to calculate centered crops and fitted rectangles before changing the aspect ratio of video. Input source and target pixel dimensions to get crop coordinates and fit dimensions. No media upload or file modification is required.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>http://everygen-ai.co/</Application_Info_URL>
+      <Application_Order_URL />
+      <Application_Screenshot_URL />
+      <Application_Icon_URL />
+      <Application_XML_File_URL>https://raw.githubusercontent.com/joey-goodjob/video-frame-planner/main/pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/joey-goodjob/video-frame-planner/releases/download/v0.1.0/everygen_video_frame_planner-0.1.0.tar.gz</Primary_Download_URL>
+      <Secondary_Download_URL />
+      <Additional_Download_URL_1 />
+      <Additional_Download_URL_2 />
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Redistribution permitted under the MIT license.</Distribution_Permissions>
+    <EULA>MIT License
+
+Copyright (c) 2026 EveryGen Video Studio contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</EULA>
+  </Permissions>
+</XML_DIZ_INFO>
