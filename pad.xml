@@ -79,8 +79,8 @@
     <Application_URLs>
       <Application_Info_URL>http://everygen-ai.co/</Application_Info_URL>
       <Application_Order_URL />
-      <Application_Screenshot_URL />
-      <Application_Icon_URL />
+      <Application_Screenshot_URL>https://raw.githubusercontent.com/joey-goodjob/video-frame-planner/main/shot.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://raw.githubusercontent.com/joey-goodjob/video-frame-planner/main/icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/joey-goodjob/video-frame-planner/main/pad.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
